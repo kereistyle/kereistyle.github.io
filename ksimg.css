@@ -1,0 +1,6 @@
+.ksimgb{border:1.5px solid var(--line);background:var(--card);color:var(--acc);border-radius:99px;padding:4px 11px;font:700 12px var(--fb);cursor:pointer;white-space:nowrap}
+.ksimgb:hover{border-color:var(--acc)}
+.ksimgov{z-index:70;cursor:default}
+.ksimgbox{display:grid;gap:12px;justify-items:center;max-height:94vh}
+.ksimgbox img{max-height:82vh;max-width:92vw;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.ksimgbox .btn{text-decoration:none}
